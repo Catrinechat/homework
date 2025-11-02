@@ -1,4 +1,4 @@
-import React from 'react'
+import React from 'react';
 
 const FormsPage = () => {
   return (
@@ -36,54 +36,45 @@ const FormsPage = () => {
 
     <button type="submit" className='btn btn-outline-primary'>Отправить</button>
           </form>
-        </div>
-
-    </div>
-
+              </div>
             </div>
-
- </div>
+          </div>
+      </div>
 
 <div className='row mt-5'>
    <div className='col-md-12'>
        <div className='card'>
            <div className='card-header'>
             <h4 className='mb-0'>Обратная связь</h4>
-
-           </div>
+  </div>
            <div className='card-body'>
             <form>
            <div className='mb-3'>
                 <label className='form-label'>Оцените наш сервис</label>
-<select className='form-select'>
-    <option value="">Выберите оценку </option>
+  <select className='form-select'>
+     <option value="">Выберите оценку </option>
      <option value="1">1 звезда ⭐ </option>
-      <option value="2">2 звезды ⭐⭐ </option>
-       <option value="3">3 звезды ⭐⭐⭐ </option>
-        <option value="4">4 звезды ⭐⭐⭐⭐ </option>
-         <option value="5">5 звёзд ⭐⭐⭐⭐⭐ </option>
+     <option value="2">2 звезды ⭐⭐ </option>
+     <option value="3">3 звезды ⭐⭐⭐ </option>
+     <option value="4">4 звезды ⭐⭐⭐⭐ </option>
+     <option value="5">5 звёзд ⭐⭐⭐⭐⭐ </option>
 </select>
-<label className='form-label'>Отзыв</label>
-<textarea 
-className='form=control w-100'
-rows="5"
-placeholder='Ваш отзыв...'
-></textarea>
-
+  <label className='form-label'>Отзыв</label>
+     <textarea 
+        className='form-control w-100'
+        rows="5"
+        placeholder='Ваш отзыв...'
+      ></textarea>
            </div>
+
            <button type="submit" className='btn btn-warning w-100'>Отправить отзыв</button>
            </form>
-
-       </div>
-
-   </div>
-</div>
-
-</div>
-       
-    </div>
+                   </div>
+                </div>
+             </div>
+         </div>
+      </div>
   );
-
 };
 
 export default FormsPage

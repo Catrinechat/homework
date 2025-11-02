@@ -4,14 +4,14 @@ import ChildrenComponent from './ChildrenComponent';
 const FirstComponent = () => {
     return (
         <div>
-            <h>Первый компонент</h>
-            <p>Всем привет! это мой компонент!</p>
+            <h1>Первый компонент</h1>
+            <p>Всем привет! Это мой компонент!</p>
              <img src={logo} className="App-logo" alt="logo" />
-             <ChildrenComponent name="Мария" text="Привет мир!">
+             <ChildrenComponent name="Екатерина" text="Привет мир!">
              </ChildrenComponent>
              
         </div>
     )
-}
+};
 
 export default FirstComponent;

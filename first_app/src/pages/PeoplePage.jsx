@@ -1,10 +1,10 @@
-import React, {useState, useEffect} from 'react'
+import React, {useState, useEffect} from 'react';
 
 const PeoplePage = () => {
     const [human, setHuman] = useState([]);
 
     useEffect(() => {
-        fetch('/api/data.json')
+        fetch(`${process.env.PUBLIC_URL}/api/data.json`)
         .then((res) => res.json())
         .then((data) => setHuman(data.human || []))
     }, []);
@@ -19,11 +19,11 @@ const PeoplePage = () => {
                  <div className='card-body'>
                     <h5 className='card-title mb-1'>{hum.fio}</h5>
                     <p className='mb-1'>{hum.age}</p>
-               </div>
-            </div>
-            </div>
-            )
-            )}
+                           </div>
+                        </div>
+                    </div>
+                  )
+                )}
         </div>
     
     </div>
